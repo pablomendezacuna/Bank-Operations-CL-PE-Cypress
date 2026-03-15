@@ -1,0 +1,11 @@
+# Dependencias
+node_modules/
+
+# Archivos generados por Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Archivos de entorno y logs
+.env
+npm-debug.log*

@@ -1,0 +1,12 @@
+{
+    "base_url": "https://puente.bank.com",
+    "user_email": "verification@bank.com",
+    "user_password": "bankpassword123",
+    "client_rut": "77690123-2",
+    "debtor_rut": "78627999-6",
+    "operation_number": 100,
+    "document_number": 101,
+    "description": "Auto testing",
+    "amount": 123123,
+    "doc_id": 40
+}

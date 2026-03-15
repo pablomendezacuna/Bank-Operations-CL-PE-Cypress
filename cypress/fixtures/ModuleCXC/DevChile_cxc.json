@@ -1,0 +1,19 @@
+{
+    "user_email": "operations@bank.com",
+    "user_password": "bankpassword123",
+    "base_url": "https://dev.bank.com",
+
+    "rut_client": "77690123-2",
+    "client_name": "BANK CORP SPA",
+    "rut_debtor": "96633999-5",
+    "debtor_name": "MEGASOFT CHILE LTD",
+    "account_type": "CO",
+    "operation_number": "12301",
+    "document_number": "123",
+    "business_type": "FACTORING",
+    "description": "Auto testing",
+    "amount": "1001",
+    "document_type": "INVOICE",
+    "currency": "",
+    "tax": true
+}

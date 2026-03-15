@@ -1,0 +1,18 @@
+{
+    "base_url": "https://stage.bank.com",
+    "user_email": "operations@bank.com",
+    "user_password": "bankpassword123",
+    "approver1_email": "approver@bank.com",
+    "approver1_password": "bankpassword123",
+    "approver2_email": "treasury@bank.com",
+    "approver2_password": "bankpassword123",
+    "client_rut": "20109574123",
+    "currency": "USD",
+    "ovp1": "1000",
+    "cxc1": "2000",
+    "amount_cxc1": "500",
+    "doc1": "3000",
+    "amount_doc1": "500",
+    "payment_method": "TRANSFER",
+    "execute_draft": 1
+}

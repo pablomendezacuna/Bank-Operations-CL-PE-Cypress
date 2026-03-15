@@ -1,0 +1,19 @@
+{
+    "user_email": "operations@bank.com",
+    "user_password": "bankpassword123",
+    "base_url": "https://stage.bank.com",
+
+    "ruc_client": "20109574123",
+    "client_name": "ARC INDUSTRIAL CORP",
+    "ruc_debtor": "20100022999",
+    "debtor_name": "ADD INC",
+    "account_type": "CO",
+    "operation_number": "12301",
+    "document_number": "123AUTO",
+    "business_type": "FACTORING",
+    "description": "Auto testing",
+    "amount": "1001",
+    "document_type": "INVOICE",
+    "currency": "USD",
+    "tax": true 
+}
